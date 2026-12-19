@@ -1,0 +1,36 @@
+{
+  "stored": "ABCD-EFGH",
+  "typed": "ABCDEFGH",
+  "before": {
+    "query": "ABCDEFGH",
+    "lookupHit": false,
+    "screen": "Pairing code not found or expired."
+  },
+  "after": {
+    "query": "ABCD-EFGH",
+    "lookupHit": true,
+    "screen": "approval form (Code ABCD-EFGH)"
+  },
+  "controls": [
+    {
+      "typed": "ABCD-EFGH",
+      "beforeHit": true,
+      "afterHit": true
+    },
+    {
+      "typed": "abcd efgh",
+      "beforeHit": false,
+      "afterHit": true
+    },
+    {
+      "typed": "WXYZ-9999",
+      "beforeHit": false,
+      "afterHit": false
+    },
+    {
+      "typed": "",
+      "beforeHit": false,
+      "afterHit": false
+    }
+  ]
+}
